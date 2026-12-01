@@ -313,78 +313,103 @@ footer p {
 }
 
 
-.shelf-table-wrap {
-  margin: 1rem 0 2rem;
-  border: 1px solid var(--border);
-  border-radius: 0.75rem;
+.reading-room {
+  width: min(72rem, calc(100% - 2rem));
 }
 
-.shelf-table {
-  width: 100%;
-  border-spacing: 0;
-  font-size: 0.95rem;
-  line-height: 1.45;
+.wooden-shelf {
+  display: none;
 }
 
-.shelf-table caption {
-  padding: 0.65rem;
-  font-family: Georgia, serif;
-  font-weight: bold;
-}
-
-.shelf-table th,
-.shelf-table td {
-  padding: clamp(0.35rem, 2vw, 0.9rem);
-  text-align: left;
-  vertical-align: middle;
-}
-
-.shelf-table thead {
-  background: var(--raspberry);
-  color: var(--cream);
-}
-
-.shelf-table tbody tr:nth-child(odd) {
-  background: var(--blush);
-}
-
-.shelf-table tbody td,
-.shelf-table tbody th {
-  border-bottom: 1px solid var(--border);
-}
-
-.shelf-table tbody tr:last-child > * {
-  border-bottom: 0;
-}
-
-.shelf-table tbody a {
+.wooden-shelf.shelf-ready {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.4rem 0.75rem;
-  overflow-wrap: anywhere;
-}
-
-.shelf-table img {
-  width: clamp(2.5rem, 10vw, 5rem);
-  aspect-ratio: 2 / 3;
-  object-fit: contain;
+  align-items: end;
+  justify-content: center;
+  gap: clamp(0.3rem, 1vw, 0.6rem);
+  list-style: none;
   margin: 0;
-  border-radius: 0.2rem;
+  padding: 1.25rem 0.65rem 0;
+  border: 0.55rem solid #754832;
+  border-bottom-width: 1rem;
+  border-radius: 0.65rem;
+  background: repeating-linear-gradient(92deg, #f6dfcb 0 12px, #f4d9bf 13px 24px, #efd2b6 25px 26px);
+  box-shadow: inset 0 0 1rem #75483242, 0 0.45rem 0 #4f3023;
 }
 
-.shelf-table small {
+.wooden-shelf li {
+  display: flex;
+  margin: 0;
+}
+
+.book-spine {
+  display: grid;
+  place-items: center;
+  width: clamp(2.6rem, 8vw, 4rem);
+  height: 15.5rem;
+  padding: 0.85rem 0.25rem;
+  border: 0;
+  border-radius: 0.45rem 0.45rem 0.2rem 0.2rem;
+  background: linear-gradient(90deg, #0004, transparent 22%, #fff2 85%, #0004), var(--binding);
+  box-shadow: inset 0.15rem 0 0 #fff3, 0.15rem 0.1rem 0.3rem #422d2960;
+  color: #fffaf5;
+  cursor: pointer;
+  font: bold clamp(0.8rem, 2vw, 0.95rem)/1.25 Georgia, serif;
+}
+
+.book-spine cite {
   display: block;
-  margin-top: 0.2rem;
+  max-height: 100%;
+  padding: 0.55rem 0.2rem;
+  border-block: 1px solid #fff8;
+  font-style: normal;
+  writing-mode: vertical-rl;
+  text-align: center;
 }
 
-@media (max-width: 32rem) {
-  .shelf-table {
-    font-size: 0.85rem;
+.spine-carl { --binding: #723348; }
+.spine-roses { --binding: #8c3543; height: 16.75rem; }
+.spine-stars { --binding: #47334d; height: 14.5rem; }
+
+.book-spine:hover,
+.book-spine[aria-pressed="true"] {
+  transform: translateY(-0.35rem);
+}
+
+.book-spine[aria-pressed="true"] {
+  outline: 2px solid var(--espresso);
+  outline-offset: 2px;
+}
+
+.book-spine:focus-visible {
+  outline: 3px dashed var(--espresso);
+  outline-offset: 3px;
+}
+
+.shelf-notes {
+  min-width: 0;
+}
+
+.shelf-notes article:first-child {
+  margin-top: 0;
+}
+
+@media (min-width: 48rem) {
+  .bookshelf-layout:has(.shelf-ready) {
+    display: grid;
+    grid-template-columns: minmax(13rem, 0.8fr) minmax(0, 1.6fr);
+    align-items: start;
+    gap: 1.5rem;
   }
 
-  .shelf-table td {
-    overflow-wrap: anywhere;
+  .shelf-notes article {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 47.99rem) {
+  .bookshelf-layout {
+    display: grid;
+    gap: 1.5rem;
   }
 }
 
