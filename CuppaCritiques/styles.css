@@ -526,3 +526,23 @@ footer p {
   inset: 0;
   clip-path: inset(0 50% 0 0);
 }
+
+.footer-social-link {
+  display: inline-grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin-top: 0.6rem;
+  place-items: center;
+  border: 1px solid var(--soft-pink);
+  border-radius: 50%;
+  color: var(--cream);
+}
+
+.footer-social-link:hover {
+  background: var(--soft-pink);
+  color: var(--espresso);
+}
+
+.footer-social-link:focus-visible {
+  outline-color: var(--cream);
+}
