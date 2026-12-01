@@ -509,3 +509,20 @@ footer p {
     width: 7rem;
   }
 }
+
+.rating-cup {
+  position: relative;
+  display: block;
+}
+
+.rating-cup.empty-cup img,
+.rating-cup.half-cup img:first-child {
+  opacity: 0.38;
+  filter: grayscale(1);
+}
+
+.rating-cup.half-cup img + img {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(0 50% 0 0);
+}
