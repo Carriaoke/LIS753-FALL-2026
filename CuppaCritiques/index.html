@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Home | Carrianne’s Cuppa Critiques</title>
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -36,17 +36,33 @@
     </nav>
   </header>
 
-  <main id="main-content">
-    <h1>Welcome to Cuppa Critiques</h1>
-    <p>Grab your favorite drink and settle in. This is where I share
-      what I’m listening to, what I’d recommend, and what’s next on my shelf.</p>
+  <main id="main-content" class="home-page">
+    <h1>Find your next listen</h1>
+    <p>Grab your iced coffee. I’ve got a book to tell you about.</p>
 
+    <section class="featured-review" aria-labelledby="featured-title">
+      <a class="featured-cover" href="reviews.html#dungeon-crawler-carl">
+        <img src="https://images.penguinrandomhouse.com/cover/9780593820247" alt="Read the Dungeon Crawler Carl review" width="160" height="240" referrerpolicy="no-referrer">
+      </a>
+      <div>
+        <p class="feature-label">Featured audiobook review</p>
+        <h2 id="featured-title"><cite>Dungeon Crawler Carl</cite></h2>
+        <p>Matt Dinniman · 5 out of 5 cups</p>
+        <p>An alien game show, a dungeon full of traps, and a cat named Princess Donut. Come for the chaos and stay for Carl and Donut’s banter.</p>
+        <a class="feature-button" href="reviews.html#dungeon-crawler-carl">Read the spoiler-free review</a>
+      </div>
+    </section>
 
-    <h2>Find your next listen</h2>
-    <ul>
-      <li><a href="reviews.html">Read my spoiler-free book reviews</a>.</li>
-      <li><a href="shelf.html">Browse My Reading Shelf</a> for ideas.</li>
-      <li><a href="about.html#cuppa-scale">See how I rate books</a>.</li>
+    <h2>Explore CuppaCritiques</h2>
+    <ul class="home-paths" role="list">
+      <li>
+        <a href="shelf.html"><strong>My Reading Shelf</strong></a>
+        <p>Pick a book for your mood, from chaotic adventures to a few quiet pages of poetry.</p>
+      </li>
+      <li>
+        <a href="about.html#cuppa-scale"><strong>The Cuppa Scale</strong></a>
+        <p>See what earns a book five cups and how narration factors into my reviews.</p>
+      </li>
     </ul>
 
     <p>Already have a title in mind?
