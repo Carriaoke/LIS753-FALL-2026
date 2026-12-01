@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>My Reading Shelf | Carrianne’s Cuppa Critiques</title>
-  <link rel="stylesheet" href="styles.css?v=2">
+  <link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -36,56 +36,82 @@
     </nav>
   </header>
 
-  <main id="main-content">
+  <main id="main-content" class="reading-room">
     <h1>My Reading Shelf</h1>
     <p>Sometimes I want an audiobook I can disappear into for hours. Other times,
       a few poems with my iced coffee will do. Here’s a little of what
       you’ll find on my shelf.</p>
 
-    <h2>Pick a book for your mood</h2>
-    <div class="shelf-table-wrap">
-      <table class="shelf-table">
-        <caption>Books on my reading shelf</caption>
-        <thead>
-          <tr>
-            <th scope="col">Book</th>
-            <th scope="col">Author</th>
-            <th scope="col">Read it for</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <th scope="row">
-              <a href="reviews.html#dungeon-crawler-carl">
-                <img src="https://images.penguinrandomhouse.com/cover/9780593820247" alt="" width="80" height="120" referrerpolicy="no-referrer">
-                <span><cite>Dungeon Crawler Carl</cite><small>Read my review</small></span>
-              </a>
-            </th>
-            <td>Matt Dinniman</td>
-            <td>A chaotic adventure with a scene-stealing cat.</td>
-          </tr>
-          <tr>
-            <th scope="row">
-              <a href="https://www.bloomsbury.com/us/court-of-thorns-and-roses-9781635575569/">
-                <img src="https://res.cloudinary.com/bloomsbury-atlas/image/upload/w_360,c_scale,dpr_1.5/jackets/9781635575569.jpg" alt="" width="80" height="120" referrerpolicy="no-referrer">
-                <span><cite>A Court of Thorns and Roses</cite><small>Explore the book</small></span>
-              </a>
-            </th>
-            <td>Sarah J. Maas</td>
-            <td>Faerie courts, dangerous bargains, and romance.</td>
-          </tr>
-          <tr>
-            <th scope="row">
-              <a href="https://www.simonandschuster.com/books/The-Dark-Between-Stars/Atticus/9781982104863">
-                <img src="https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781982104863/the-dark-between-stars-9781982104863_lg.jpg" alt="" width="80" height="120" referrerpolicy="no-referrer">
-                <span><cite>The Dark Between Stars</cite><small>Explore the book</small></span>
-              </a>
-            </th>
-            <td>Atticus</td>
-            <td>Short poems to dip into when you have a few minutes.</td>
-          </tr>
-        </tbody>
-      </table>
+    <h2>Pick a book off the shelf</h2>
+    <p>Choose a spine to open its review or notes.</p>
+    <div class="bookshelf-layout">
+      <ul class="wooden-shelf" role="list">
+        <li><button type="button" class="book-spine spine-carl" aria-controls="shelf-carl" aria-pressed="true"><cite>Dungeon Crawler Carl</cite></button></li>
+        <li><button type="button" class="book-spine spine-roses" aria-controls="shelf-roses" aria-pressed="false"><cite>A Court of Thorns and Roses</cite></button></li>
+        <li><button type="button" class="book-spine spine-stars" aria-controls="shelf-stars" aria-pressed="false"><cite>The Dark Between Stars</cite></button></li>
+      </ul>
+      <div class="shelf-notes">
+        <article id="shelf-carl" aria-labelledby="shelf-carl-title">
+      <h2 id="shelf-carl-title"><cite>Dungeon Crawler Carl</cite></h2>
+      <p>By Matt Dinniman · Spoiler-free audiobook review</p>
+
+      <p>The easiest way to sell me on <cite>Dungeon Crawler Carl</cite> is to
+        tell me there’s a cat named Princess Donut. The harder part is
+        explaining how a story about an alien game show got me genuinely
+        invested in whether a guy and his cat would make it through the next room.</p>
+
+      <p>Carl and Donut are the reason the whole thing works. Carl is trying
+        to keep them alive, and Donut has opinions about how he should be
+        doing it. Their banter gives the dungeon some personality, but it’s
+        the way they start to look out for each other that gives the story
+        its heart. The audiobook makes that dynamic even more fun. You can
+        hear Donut’s outrage before she’s finished a sentence.</p>
+
+      <p>There’s a learning curve. The game rules, notifications, and stats
+        come fast, and I found the story most engaging when Carl had a
+        problem to solve and Donut had something to say about his solution.
+        If you enjoy video game mechanics, there’s a lot to dig into.
+        If you’re here for the cat, I get it.</p>
+
+      <h3>Pick it up if you like</h3>
+      <ul>
+        <li>Dark humor and chaotic adventures</li>
+        <li>Ridiculous takes on reality TV</li>
+        <li>Survival stories with unexpectedly sweet friendships</li>
+      </ul>
+
+      <p>I’d start with the audiobook.</p>
+
+      <div class="book-rating">
+  <span class="rating-cups" aria-hidden="true">
+    <img src="images/teacup.png" alt="">
+    <img src="images/teacup.png" alt="">
+    <img src="images/teacup.png" alt="">
+    <img src="images/teacup.png" alt="">
+    <img src="images/teacup.png" alt="">
+  </span>
+  <strong>5 out of 5 cups</strong>
+</div>
+      <p><a href="about.html#cuppa-scale">See how I rate books on the Cuppa Scale</a>.</p>
+
+      <p><a href="https://search.worldcat.org/search?q=Dungeon+Crawler+Carl+Matt+Dinniman">
+        Find <cite>Dungeon Crawler Carl</cite> at a library
+      </a>.</p>
+    
+        </article>
+        <article id="shelf-roses" aria-labelledby="shelf-roses-title">
+          <h2 id="shelf-roses-title"><cite>A Court of Thorns and Roses</cite></h2>
+          <p>By Sarah J. Maas · Shelf notes</p>
+          <p>Pick this up when you’re in the mood for faerie courts, dangerous bargains, and romance.</p>
+          <p><a href="https://www.bloomsbury.com/us/court-of-thorns-and-roses-9781635575569/">Explore the book at Bloomsbury</a>.</p>
+        </article>
+        <article id="shelf-stars" aria-labelledby="shelf-stars-title">
+          <h2 id="shelf-stars-title"><cite>The Dark Between Stars</cite></h2>
+          <p>By Atticus · Shelf notes</p>
+          <p>A collection of short poems to dip into when you have a few quiet minutes.</p>
+          <p><a href="https://www.simonandschuster.com/books/The-Dark-Between-Stars/Atticus/9781982104863">Explore the book at Simon &amp; Schuster</a>.</p>
+        </article>
+      </div>
     </div>
 
     <h2>Borrow your next listen</h2>
@@ -98,5 +124,24 @@
   <footer>
     <p>Carrianne’s Cuppa Critiques</p>
   </footer>
+  <script>
+    const spines = document.querySelectorAll('.book-spine');
+    const bookshelf = document.querySelector('.wooden-shelf');
+
+    function selectBook(selectedSpine) {
+      spines.forEach((spine) => {
+        const selected = spine === selectedSpine;
+        spine.setAttribute('aria-pressed', String(selected));
+        document.getElementById(spine.getAttribute('aria-controls')).hidden = !selected;
+      });
+    }
+
+    spines.forEach((spine) => {
+      spine.addEventListener('click', () => selectBook(spine));
+    });
+
+    selectBook(spines[0]);
+    bookshelf.classList.add('shelf-ready');
+  </script>
 </body>
 </html>
